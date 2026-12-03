@@ -1,34 +1,21 @@
-# TV Lupa 1 — site institucional
+# Correção do site TV Lupa no GitHub Pages
 
-Site estático, responsivo e sem dependências de servidor, preparado para publicação no GitHub Pages.
+Estes arquivos foram ajustados para a estrutura atual do repositório: todos ficam diretamente na raiz, sem as pastas `css/`, `js/` e `assets/`.
 
-## Arquivos
+## Aplicar a correção
 
-- `index.html`: estrutura, conteúdo e links oficiais.
-- `css/styles.css`: identidade visual responsiva, abertura animada e estados de interação.
-- `js/main.js`: abertura, menu móvel, ano do rodapé e aviso de privacidade.
-- `assets/tv-lupa1-logo.jpg`: imagem original do perfil oficial `@tvlupa1`, usada sem redesenho.
+1. Baixe e extraia o ZIP.
+2. Abra o repositório `studiodesenvolvedor/lupa` no GitHub.
+3. Na branch `principal`, substitua na raiz os arquivos `index.html`, `styles.css`, `main.js` e `tv-lupa1-logo.jpg` pelos arquivos deste pacote.
+4. Faça o commit das alterações.
+5. Aguarde a atualização do GitHub Pages e recarregue o site com `Ctrl + F5` (Windows) ou `Cmd + Shift + R` (Mac).
 
-## Publicar no GitHub Pages
+Como o site já está sendo servido pelo GitHub Pages, mantenha a configuração atual de publicação em vez de trocar a branch ou a pasta.
 
-1. Crie um repositório no GitHub e envie para ele os arquivos e pastas que estão dentro desta pasta. O `index.html` deve ficar na raiz do repositório.
-2. No GitHub, abra **Settings → Pages**.
-3. Em **Build and deployment**, selecione **Deploy from a branch**.
-4. Selecione a branch `main` e a pasta `/(root)`; clique em **Save**.
-5. Aguarde a publicação indicada na tela do Pages e acesse o endereço mostrado pelo GitHub.
+## O que foi corrigido
 
-Para atualizar o site, altere os arquivos, faça commit e envie as mudanças para a mesma branch. O Pages fará uma nova publicação automaticamente.
+- CSS: `./styles.css`
+- JavaScript: `./main.js`
+- Logotipo: `./tv-lupa1-logo.jpg`
 
-## Editar conteúdo
-
-- Substitua os cartões marcados com colchetes (`[ ... ]`) por dados e textos publicados pela emissora.
-- Para notícias, altere título, resumo, categoria, data, imagem e destino dos links em `index.html`. Use matérias e imagens oficiais.
-- Para acrescentar programas, copie um bloco `<article class="program-card">` da área de programação e substitua todos os campos editáveis.
-- A transmissão usa o endereço público oficial `https://tv.lupa1.tv/`. O player da emissora não é incorporado aqui porque o endereço disponível é uma página completa, não um endereço de incorporação confirmado; os botões abrem a transmissão oficial em nova aba.
-- Os links do Instagram e YouTube apontam para os perfis oficiais. Endereço, telefone e e-mail não foram preenchidos porque não foram confirmados para este projeto.
-- A seção Privacidade é um aviso de edição; inclua a política oficial antes de adicionar formulário ou coleta de dados.
-- A abertura mostra o arquivo original do logotipo por inteiro para preservar a marca. Ela dura cerca de 3,4 segundos, pode ser pulada, não se repete na mesma sessão e é simplificada para quem prefere movimento reduzido.
-
-## Ajustes importantes
-
-Este projeto não usa formulário com envio simulado, API, rastreadores ou reprodução automática. Fontes tipográficas externas são carregadas do Google Fonts; se indisponíveis, o site usa fontes locais de sistema.
+Os links agora apontam para a raiz do projeto e funcionam no endereço de projeto `https://studiodesenvolvedor.github.io/lupa/`.
